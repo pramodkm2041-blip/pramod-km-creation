@@ -1,0 +1,6 @@
+{
+  "name": "Research Flash AI",
+  "description": "European Roulette (0-36) historical research calculator, probability simulator, 15 statistical analysis modules, and out-of-sample accuracy lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

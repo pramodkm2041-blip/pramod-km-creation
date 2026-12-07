@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Research Flash AI</string>
+    <string name="app_subtitle">Historical Roulette Research &amp; Statistical Calculator</string>
+    <string name="app_version_label">Version 3.0</string>
+</resources>
